@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hoja de Ruta Offline: Las Flores → Sierra de los Padres</title>
+<style>
+  :root {
+    --bg: #f4f6f8;
+    --card: #ffffff;
+    --primary: #1b4332;
+    --accent: #2d6a4f;
+    --info-bg: #ecfdf5;
+    --info-border: #10b981;
+    --info-text: #065f46;
+    --text: #1f2937;
+    --muted: #4b5563;
+    --border: #d1d5db;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding: 16px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  header {
+    background: var(--primary);
+    color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+  }
+  header h1 { font-size: 1.45rem; margin-bottom: 6px; }
+  header p { font-size: 0.92rem; opacity: 0.92; }
+  .summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+  .stat-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px;
+    text-align: center;
+  }
+  .stat-box .label { font-size: 0.78rem; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+  .stat-box .val { font-size: 1.25rem; font-weight: 700; color: var(--primary); margin-top: 2px; }
+  .alert-info {
+    background: var(--info-bg);
+    border-left: 5px solid var(--info-border);
+    color: var(--info-text);
+    padding: 12px 16px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+    font-size: 0.92rem;
+  }
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  button {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  button.secondary { background: #4b5563; }
+  button:hover { opacity: 0.92; }
+  .leg {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 14px;
+  }
+  .leg.done { opacity: 0.65; background: #f9fafb; }
+  .leg-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+  }
+  .km-badge {
+    background: var(--primary);
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 4px 10px;
+    border-radius: 20px;
+    white-space: nowrap;
+  }
+  .leg-title { font-size: 1.15rem; font-weight: 700; color: var(--primary); }
+  .leg-sub { font-size: 0.85rem; color: var(--muted); }
+  .poi-list { margin-left: 18px; margin-top: 6px; }
+  .poi-list li { margin-bottom: 6px; font-size: 0.93rem; }
+  .tip {
+    margin-top: 10px;
+    background: #eff6ff;
+    border-left: 3px solid #2563eb;
+    padding: 8px 12px;
+    font-size: 0.86rem;
+    color: #1e40af;
+    border-radius: 4px;
+  }
+  .check-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--muted);
+    cursor: pointer;
+    user-select: none;
+  }
+  input[type="checkbox"] { width: 17px; height: 17px; accent-color: var(--primary); }
+  footer {
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--muted);
+    margin-top: 20px;
+    padding-bottom: 20px;
+  }
+  @media print {
+    body { background: #fff; padding: 0; max-width: 100%; }
+    .controls, .check-label { display: none !important; }
+    .leg { break-inside: avoid; border: 1px solid #999; box-shadow: none; }
+    header { background: #1b4332 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .alert-info { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Hoja de Ruta Offline: Las Flores → Sierra de los Padres</h1>
+  <p>Corredor: Ruta Provincial 30 → Ruta Nacional 226 → Acceso Sierra de los Padres</p>
+</header>
+
+<div class="summary-grid">
+  <div class="stat-box">
+    <div class="label">Distancia Total</div>
+    <div class="val">~331 km</div>
+  </div>
+  <div class="stat-box">
+    <div class="label">Tiempo Estimado</div>
+    <div class="val">4 h 13 min</div>
+  </div>
+  <div class="stat-box">
+    <div class="label">Centros con Combustible</div>
+    <div class="val">Las Flores · Tandil · Balcarce</div>
+  </div>
+  <div class="stat-box">
+    <div class="label">Perfil del Tramo</div>
+    <div class="val">Pampa + Sierras</div>
+  </div>
+</div>
+
+<div class="alert-info">
+  <strong>⛽ LOGÍSTICA DE COMBUSTIBLE Y SERVICIOS:</strong> Este corredor evita el tramo largo sin servicios de la RP 29. Tenés estaciones de servicio y asistencia en <strong>Las Flores</strong>, <strong>Tandil</strong> y <strong>Balcarce</strong> (además de zonas intermedias en el trayecto).
+</div>
+
+<div class="controls">
+  <button onclick="window.print()">🖨️ Imprimir / Guardar PDF</button>
+  <button class="secondary" onclick="toggleAll(false)">Reiniciar paradas</button>
+</div>
+
+<div id="itinerary">
+
+  <div class="leg" data-id="leg1">
+    <div class="leg-header">
+      <div>
+        <span class="km-badge">Km 0 · Salida</span>
+        <div class="leg-title" style="margin-top:6px;">Las Flores (Empalme RN 3 / RP 30)</div>
+        <div class="leg-sub">Punto de partida y carga inicial de combustible</div>
+      </div>
+      <label class="check-label"><input type="checkbox" onchange="toggleLeg(this)"> Hecho</label>
+    </div>
+    <ul class="poi-list">
+      <li><strong>Plaza España y centro de Las Flores:</strong> Última carga completa de combustible y provisiones antes de tomar la RP 30 rumbo sur.</li>
+      <li><strong>Laguna del Monte / espacios verdes locales:</strong> Pausa breve si necesitás estirar las piernas tras el tramo desde Cañuelas.</li>
+    </ul>
+  </div>
+
+  <div class="leg" data-id="leg2">
+    <div class="leg-header">
+      <div>
+        <span class="km-badge">Km ~155 · Corredor Serrano</span>
+        <div class="leg-title" style="margin-top:6px;">Tandil (RP 30 → RN 226)</div>
+        <div class="leg-sub">Principal escala intermedia con servicios, gastronomía y paseos serranos</div>
+      </div>
+      <label class="check-label"><input type="checkbox" onchange="toggleLeg(this)"> Hecho</label>
+    </div>
+    <ul class="poi-list">
+      <li><strong>Parque Independencia:</strong> Mirador clásico sobre la ciudad y las sierras, con escalinatas y vistas abiertas.</li>
+      <li><strong>Lago del Fuerte:</strong> Paseo costanero arbolado, puente, espacios para mate y gastronomía regional.</li>
+      <li><strong>Productos regionales y salames / quesos:</strong> Ideal para abastecerse o hacer una parada de almuerzo/café.</li>
+    </ul>
+    <div class="tip">⛽ Excelente punto para reponer combustible y descansar antes del tramo hacia Balcarce por RN 226.</div>
+  </div>
+
+  <div class="leg" data-id="leg3">
+    <div class="leg-header">
+      <div>
+        <span class="km-badge">Km ~230 · Escala Serrana</span>
+        <div class="leg-title" style="margin-top:6px;">Balcarce (por RN 226)</div>
+        <div class="leg-sub">~75 km desde Tandil por RN 226 y a ~100 km de Sierra de los Padres</div>
+      </div>
+      <label class="check-label"><input type="checkbox" onchange="toggleLeg(this)"> Hecho</label>
+    </div>
+    <ul class="poi-list">
+      <li><strong>Museo Fangio:</strong> Exhibición icónica del automovilismo y la historia de Juan Manuel Fangio en pleno centro.</li>
+      <li><strong>Sierra La Barrosa:</strong> Miradores panorámicos y senderos junto al Autódromo Juan Manuel Fangio.</li>
+      <li><strong>Confiterías del centro:</strong> Parada dulce tradicional con el clásico Postre Balcarce.</li>
+    </ul>
+  </div>
+
+  <div class="leg" data-id="leg4">
+    <div class="leg-header">
+      <div>
+        <span class="km-badge">Km 331 · Destino Final</span>
+        <div class="leg-title" style="margin-top:6px;">Sierra de los Padres (RN 226 → Acceso a la Sierra)</div>
+        <div class="leg-sub">A unos 27 km al oeste de Mar del Plata por RN 226</div>
+      </div>
+      <label class="check-label"><input type="checkbox" onchange="toggleLeg(this)"> Hecho</label>
+    </div>
+    <ul class="poi-list">
+      <li><strong>Reserva Natural Sierra de los Padres:</strong> Senderos entre flora serrana y vistas panorámicas de la comarca.</li>
+      <li><strong>Gruta de los Pañuelos:</strong> Formación rocosa y espacio tradicional de paseo y descanso en la sierra.</li>
+      <li><strong>Centro comercial y miradores de la cumbre:</strong> Casas de té, restaurantes serranos, artesanías y vistas hacia el valle y el mar a lo lejos.</li>
+    </ul>
+  </div>
+
+</div>
+
+<footer>
+  Archivo autónomo sin dependencias externas · Funciona 100% sin conexión a internet (Modo Avión / Sin Señal).
+</footer>
+
+<script>
+  const STORAGE_KEY = 'ruta_lasflores_sierradelospadres_v1';
+  function loadState() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+      document.querySelectorAll('.leg').forEach(leg => {
+        const id = leg.dataset.id;
+        const cb = leg.querySelector('input[type="checkbox"]');
+        if (saved[id]) {
+          cb.checked = true;
+          leg.classList.add('done');
+        }
+      });
+    } catch (e) {}
+  }
+  function toggleLeg(cb) {
+    const leg = cb.closest('.leg');
+    leg.classList.toggle('done', cb.checked);
+    saveState();
+  }
+  function toggleAll(state) {
+    document.querySelectorAll('.leg').forEach(leg => {
+      const cb = leg.querySelector('input[type="checkbox"]');
+      cb.checked = state;
+      leg.classList.toggle('done', state);
+    });
+    saveState();
+  }
+  function saveState() {
+    try {
+      const state = {};
+      document.querySelectorAll('.leg').forEach(leg => {
+        state[leg.dataset.id] = leg.querySelector('input[type="checkbox"]').checked;
+      });
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    } catch (e) {}
+  }
+  loadState();
+</script>
+</body>
+</html>
